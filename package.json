@@ -1,0 +1,27 @@
+{
+  "name": "homeworksessionfive",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "coba": "mocha tests --recursive",
+    "report": "mocha tests --recursive --reporter mocha-simple-html-reporter --reporter-options output=report.html"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gibral081202/homeWorkSessionFive.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Gibral081202/homeWorkSessionFive/issues"
+  },
+  "homepage": "https://github.com/Gibral081202/homeWorkSessionFive#readme",
+  "devDependencies": {
+    "ajv": "^8.20.0",
+    "chai": "^4.5.0",
+    "mocha": "^11.7.6",
+    "mocha-simple-html-reporter": "^2.0.0",
+    "supertest": "^7.2.2"
+  }
+}
